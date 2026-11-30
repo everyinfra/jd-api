@@ -434,6 +434,12 @@ EveryInfra 服务条款要求你自行确保数据用法符合适用法律和相
 }
 ```
 
+<!-- company-info -->
+## Company
+
+EveryInfra LLC · 30 N Gould St, Ste N, Sheridan, WY 82801, USA · +1 (307) 418-3419 · [everyinfra.com](https://everyinfra.com)
+<!-- /company-info -->
+
 ## License
 
 MIT
