@@ -434,6 +434,12 @@ EveryInfra 服务条款要求你自行确保数据用法符合适用法律和相
 }
 ```
 
+## Updates
+
+One data API test like the ones above, every day on Telegram: [t.me/everyinfra](https://t.me/everyinfra)
+
+每天一条数据接口实测，发在 Telegram 频道：[t.me/everyinfra](https://t.me/everyinfra)
+
 <!-- company-info -->
 ## Company
 
