@@ -1,10 +1,14 @@
 # JD.com API（京东 API）
 
+> **已并入 [china-ecommerce-api/jd](https://github.com/everyinfra/china-ecommerce-api/tree/main/jd)**，这个仓不再更新。
+>
+> **This repo has moved to [china-ecommerce-api/jd](https://github.com/everyinfra/china-ecommerce-api/tree/main/jd).** It is archived and no longer updated.
+
 [English](#english) · [中文](#中文)
 
 ## English
 
-This repo reads public JD.com data with Python or curl. You can search products by keyword and read product details, the current price, and buyer reviews. You need one EveryInfra API key. You do not need a JD.com account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $2.44 to $8.00 per 1,000 calls. Failed calls and empty results are not charged. The EveryInfra JD.com API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=en_intro>
+This repo reads public JD.com data with Python or curl. You can search products by keyword and read product details, the current price, and buyer reviews. You need one EveryInfra API key. You do not need a JD.com account or cookie. The same API also works as an MCP tool in Claude and Cursor. Billing is per call: these 4 capabilities cost $2.44 to $8.00 per 1,000 calls. Failed calls are not charged. The EveryInfra JD.com API has 7 capabilities, all listed on the platform page: <https://everyinfra.com/en/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=en_intro>
 
 ### Quick start
 
@@ -72,9 +76,8 @@ Custom connectors in Claude on the web and desktop, and ChatGPT, accept only a U
 | `product_price` | $5.56 |
 | `reviews` | $8.00 |
 
-- Billing is per call, about $0.0024 to $0.008 each. Failed calls, empty results, parameter errors, and authentication failures are not charged.
+- Billing is per call, about $0.0024 to $0.008 each. Failed calls, parameter errors, and authentication failures are not charged.
 - `search` is billed by the rows you ask for: every 5 rows count as one call, and blocks that come back with no rows are not charged.
-- A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=en_pricing>
 - Prices for the other 3 JD.com capabilities are on the platform page: <https://everyinfra.com/en/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=en_pricing>
 
 ### Fields
@@ -179,7 +182,7 @@ No. Send the `Authorization: Bearer` header with your API key. The request body 
 
 **How much does it cost? Are failed calls charged? Is there a free allowance?**
 
-Billing is per call, from $2.44 per 1,000 calls. Failed calls, empty results, parameter errors, and authentication failures are not charged. A new account gets a $1 trial allowance, valid for 24 hours. No credit card is needed. How to claim it: <https://everyinfra.com/en/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=en_faq>
+Billing is per call, from $2.44 per 1,000 calls. Failed calls, parameter errors, and authentication failures are not charged.
 
 **Can I connect the JD.com API to Claude or Cursor?**
 
@@ -216,7 +219,7 @@ Before release, we ran the 4 commands in Quick start against the live API with t
 
 ## 中文
 
-本仓库用 Python 或 curl 读京东公开数据：按关键词搜商品，读商品详情、当前价格和买家评价。只需一把 EveryInfra API Key，不用京东账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $2.44 到 $8.00，失败和空结果不收费。京东共 7 个能力：<https://everyinfra.com/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=zh_intro>
+本仓库用 Python 或 curl 读京东公开数据：按关键词搜商品，读商品详情、当前价格和买家评价。只需一把 EveryInfra API Key，不用京东账号和 Cookie，也能作为 MCP 工具接进 Claude、Cursor。按调用次数计费，这 4 个能力每千次 $2.44 到 $8.00，失败不收费。京东共 7 个能力：<https://everyinfra.com/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=zh_intro>
 
 ### 快速开始
 
@@ -284,9 +287,8 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 | 商品价格 | `product_price` | $5.56 |
 | 评价 | `reviews` | $8.00 |
 
-- 按调用次数计费，每次约 $0.0024 到 $0.008；失败、空结果、参数错误和鉴权失败都不收费。
+- 按调用次数计费，每次约 $0.0024 到 $0.008；失败、参数错误和鉴权失败都不收费。
 - `search` 按要的条数计费，每 5 条算一次调用，没返回数据的部分不收费。
-- 新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=zh_pricing>
 - 京东其他 3 个能力的单价见平台页 <https://everyinfra.com/jd-api?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=zh_pricing>
 
 ### 返回字段
@@ -391,7 +393,7 @@ Claude 网页版和桌面版的自定义连接器、ChatGPT 只能填网址：�
 
 **怎么收费？失败了收不收钱？有免费额度吗？**
 
-按调用次数计费，每千次 $2.44 起。失败、空结果、参数错误和鉴权失败都不收费。新账号有 $1 试用额度，24 小时内有效，不用信用卡，领取方式见定价页 <https://everyinfra.com/pricing?utm_source=github&utm_medium=example_repo&utm_campaign=jd-api&utm_content=zh_faq>
+按调用次数计费，每千次 $2.44 起。失败、参数错误和鉴权失败都不收费。
 
 **能把京东接口接进 Claude、Cursor 吗？**
 
